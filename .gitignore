@@ -1,0 +1,9 @@
+# Службові файли Dart і pub
+.dart_tool/
+build/
+.packages
+*.exe
+
+# Локальні змінні середовища та тимчасові файли
+.env
+data/

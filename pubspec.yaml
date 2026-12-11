@@ -1,0 +1,15 @@
+name: support_service
+description: Лабораторна робота 4. Модульний консольний застосунок і HTTP-сервіс реєстру звернень до підтримки.
+version: 1.0.0
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  args: ^2.7.0
+  http: ^1.7.0
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
